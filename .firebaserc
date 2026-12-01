@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "rh-smart-portal-cola-dev",
+    "cola-dev": "rh-smart-portal-cola-dev"
+  }
+}
